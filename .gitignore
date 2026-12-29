@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Ignore local ad-hoc fetches and generated reports
+digests/
+reports/

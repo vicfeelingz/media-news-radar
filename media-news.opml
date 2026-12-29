@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Media News Radar - Tier-1 Global Politics, Finance &amp; Tech Official RSS</title>
+  </head>
+  <body>
+    <outline text="Media News / 01 AI" title="Media News / 01 AI">
+      <outline type="rss" text="FT - Artificial Intelligence" title="FT - Artificial Intelligence" xmlUrl="https://www.ft.com/artificial-intelligence?format=rss" htmlUrl="https://www.ft.com/artificial-intelligence" />
+      <outline type="rss" text="NYT - Artificial Intelligence" title="NYT - Artificial Intelligence" xmlUrl="https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/spotlight/artificial-intelligence/rss.xml" htmlUrl="https://www.nytimes.com/spotlight/artificial-intelligence" />
+      <outline type="rss" text="The Information" title="The Information" xmlUrl="https://www.theinformation.com/feed" htmlUrl="https://www.theinformation.com/" />
+      <outline type="rss" text="MIT Technology Review - AI" title="MIT Technology Review - AI" xmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/feed" htmlUrl="https://www.technologyreview.com/topic/artificial-intelligence/" />
+      <outline type="rss" text="WIRED - AI" title="WIRED - AI" xmlUrl="https://www.wired.com/feed/tag/ai/latest/rss" htmlUrl="https://www.wired.com/tag/ai/" />
+      <outline type="rss" text="TechCrunch - AI" title="TechCrunch - AI" xmlUrl="https://techcrunch.com/category/artificial-intelligence/feed/" htmlUrl="https://techcrunch.com/category/artificial-intelligence/" />
+      <outline type="rss" text="The Verge - AI" title="The Verge - AI" xmlUrl="https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" htmlUrl="https://www.theverge.com/ai-artificial-intelligence" />
+      <outline type="rss" text="The Decoder" title="The Decoder" xmlUrl="https://the-decoder.com/feed/" htmlUrl="https://the-decoder.com/" />
+    </outline>
+    <outline text="Media News / 02 Tech" title="Media News / 02 Tech">
+      <outline type="rss" text="FT - Technology" title="FT - Technology" xmlUrl="https://www.ft.com/technology?format=rss" htmlUrl="https://www.ft.com/technology" />
+      <outline type="rss" text="WSJ - Technology" title="WSJ - Technology" xmlUrl="https://feeds.content.dowjones.io/public/rss/RSSWSJD" htmlUrl="https://www.wsj.com/tech" />
+      <outline type="rss" text="Bloomberg - Technology" title="Bloomberg - Technology" xmlUrl="https://feeds.bloomberg.com/technology/news.rss" htmlUrl="https://www.bloomberg.com/technology" />
+      <outline type="rss" text="NYT - Technology" title="NYT - Technology" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" htmlUrl="https://www.nytimes.com/section/technology" />
+      <outline type="rss" text="The Economist - Science &amp; Tech" title="The Economist - Science &amp; Tech" xmlUrl="https://www.economist.com/science-and-technology/rss.xml" htmlUrl="https://www.economist.com/science-and-technology" />
+      <outline type="rss" text="Ars Technica - Tech" title="Ars Technica - Tech" xmlUrl="https://feeds.arstechnica.com/arstechnica/technology-lab" htmlUrl="https://arstechnica.com/information-technology/" />
+      <outline type="rss" text="SCMP - Tech" title="SCMP - Tech" xmlUrl="https://www.scmp.com/rss/36/feed" htmlUrl="https://www.scmp.com/tech" />
+    </outline>
+    <outline text="Media News / 03 Business &amp; Markets" title="Media News / 03 Business &amp; Markets">
+      <outline type="rss" text="FT - Markets" title="FT - Markets" xmlUrl="https://www.ft.com/markets?format=rss" htmlUrl="https://www.ft.com/markets" />
+      <outline type="rss" text="FT - Companies" title="FT - Companies" xmlUrl="https://www.ft.com/companies?format=rss" htmlUrl="https://www.ft.com/companies" />
+      <outline type="rss" text="WSJ - Markets" title="WSJ - Markets" xmlUrl="https://feeds.content.dowjones.io/public/rss/RSSMarketsMain" htmlUrl="https://www.wsj.com/finance" />
+      <outline type="rss" text="WSJ - US Business" title="WSJ - US Business" xmlUrl="https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness" htmlUrl="https://www.wsj.com/business" />
+      <outline type="rss" text="Bloomberg - Markets" title="Bloomberg - Markets" xmlUrl="https://feeds.bloomberg.com/markets/news.rss" htmlUrl="https://www.bloomberg.com/markets" />
+      <outline type="rss" text="Bloomberg - Economics" title="Bloomberg - Economics" xmlUrl="https://feeds.bloomberg.com/economics/news.rss" htmlUrl="https://www.bloomberg.com/economics" />
+      <outline type="rss" text="The Economist - Business" title="The Economist - Business" xmlUrl="https://www.economist.com/business/rss.xml" htmlUrl="https://www.economist.com/business" />
+      <outline type="rss" text="The Economist - Finance &amp; Economics" title="The Economist - Finance &amp; Economics" xmlUrl="https://www.economist.com/finance-and-economics/rss.xml" htmlUrl="https://www.economist.com/finance-and-economics" />
+      <outline type="rss" text="NYT - Business" title="NYT - Business" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Business.xml" htmlUrl="https://www.nytimes.com/section/business" />
+    </outline>
+    <outline text="Media News / 04 US &amp; Geopolitics" title="Media News / 04 US &amp; Geopolitics">
+      <outline type="rss" text="FT - US" title="FT - US" xmlUrl="https://www.ft.com/world/us?format=rss" htmlUrl="https://www.ft.com/world/us" />
+      <outline type="rss" text="WSJ - US News" title="WSJ - US News" xmlUrl="https://feeds.content.dowjones.io/public/rss/RSSUSnews" htmlUrl="https://www.wsj.com/us-news" />
+      <outline type="rss" text="Bloomberg - Politics (US)" title="Bloomberg - Politics (US)" xmlUrl="https://feeds.bloomberg.com/politics/news.rss" htmlUrl="https://www.bloomberg.com/politics" />
+      <outline type="rss" text="NYT - US" title="NYT - US" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/US.xml" htmlUrl="https://www.nytimes.com/section/us" />
+      <outline type="rss" text="Washington Post - Politics" title="Washington Post - Politics" xmlUrl="https://feeds.washingtonpost.com/rss/politics" htmlUrl="https://www.washingtonpost.com/politics/" />
+      <outline type="rss" text="The Economist - United States" title="The Economist - United States" xmlUrl="https://www.economist.com/united-states/rss.xml" htmlUrl="https://www.economist.com/united-states" />
+      <outline type="rss" text="Foreign Affairs" title="Foreign Affairs" xmlUrl="https://www.foreignaffairs.com/rss.xml" htmlUrl="https://www.foreignaffairs.com/" />
+      <outline type="rss" text="Foreign Policy" title="Foreign Policy" xmlUrl="https://foreignpolicy.com/feed/" htmlUrl="https://foreignpolicy.com/" />
+      <outline type="rss" text="Semafor" title="Semafor" xmlUrl="https://www.semafor.com/rss.xml" htmlUrl="https://www.semafor.com/" />
+    </outline>
+    <outline text="Media News / 05 China &amp; Asia" title="Media News / 05 China &amp; Asia">
+      <outline type="rss" text="FT - China" title="FT - China" xmlUrl="https://www.ft.com/world/asia-pacific/china?format=rss" htmlUrl="https://www.ft.com/world/asia-pacific/china" />
+      <outline type="rss" text="The Economist - China" title="The Economist - China" xmlUrl="https://www.economist.com/china/rss.xml" htmlUrl="https://www.economist.com/china" />
+      <outline type="rss" text="SCMP - China" title="SCMP - China" xmlUrl="https://www.scmp.com/rss/4/feed" htmlUrl="https://www.scmp.com/news/china" />
+      <outline type="rss" text="SCMP - Business (China &amp; Asia)" title="SCMP - Business (China &amp; Asia)" xmlUrl="https://www.scmp.com/rss/92/feed" htmlUrl="https://www.scmp.com/business" />
+      <outline type="rss" text="NYT - Asia Pacific" title="NYT - Asia Pacific" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml" htmlUrl="https://www.nytimes.com/section/world/asia" />
+    </outline>
+  </body>
+</opml>
